@@ -1,0 +1,145 @@
+/* การตั้งค่าพื้นฐาน */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f7fa;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #edf2f7;
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+}
+
+
+.btn-contact {
+    display: inline-block;
+    background-color: #ff6464;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.btn-contact:hover {
+    background-color: #b3002d;
+}
+
+
+.profile-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 25px;
+}
+
+
+.profile-img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #ff5e5e;
+}
+
+
+.profile-info-cell {
+    padding-left: 30px;
+    vertical-align: middle;
+}
+
+.profile-info-cell h2 {
+    margin: 0 0 10px 0;
+}
+
+.profile-info-cell p {
+    margin: 5px 0;
+}
+
+
+.experience-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    margin-bottom: 30px;
+}
+
+.experience-table th,
+.experience-table td {
+    border: 1px solid #ccd1d9;
+    padding: 10px;
+    text-align: left;
+}
+
+.experience-table th {
+    background-color: #981d5b;
+    color: white;
+}
+
+.experience-table tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+
+.skills-border-box {
+    border: 2px dashed #c11e9b;
+    padding: 15px;
+    border-radius: 5px;
+    background-color: #fffdfb;
+}
+
+.skills-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+
+.skills-table td {
+    padding: 8px 12px;
+    width: 25%;
+    vertical-align: middle;
+}
+
+.skill-name {
+    font-weight: 500;
+}
+
+.skill-rating {
+    color: #db53c5;
+}
+
+
+footer {
+    margin-top: 40px;
+    border-top: 1px solid #edf2f7;
+    padding-top: 20px;
+    text-align: center;
+    font-size: 0.9em;
+    color: #718096;
+}
+
+footer a {
+    color: #007bff;
+    text-decoration: none;
+    margin: 0 5px;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}

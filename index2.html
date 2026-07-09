@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Page v2 - Profile</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #8c1090;
+            color: #333;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #bf179d;
+            color: #333;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid #edf2f7;
+            padding-bottom: 15px;
+            margin-bottom: 25px;
+        }
+
+        .btn-contact {
+            display: inline-block;
+            background-color: #e153ce;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .btn-contact:hover {
+            background-color: #b91ca4;
+        }
+
+        .profile-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 25px;
+        }
+
+        .profile-img {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #b414ac;
+        }
+
+
+        .profile-info-cell {
+            padding-left: 30px;
+            vertical-align: middle;
+        }
+
+        .profile-info-cell h2 {
+            margin: 0 0 10px 0;
+        }
+
+        .profile-info-cell p {
+            margin: 5px 0;
+        }
+
+        .experience-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+            margin-bottom: 30px;
+        }
+
+        .experience-table th,
+        .experience-table td {
+            border: 1px solid #ccd1d9;
+            padding: 10px;
+            text-align: left;
+        }
+
+        .experience-table th {
+            background-color: #6e1f6f;
+            color: white;
+        }
+
+        .experience-table tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+
+        .skills-border-box {
+            border: 2px dashed #661764;
+            padding: 15px;
+            border-radius: 5px;
+            background-color: #e153ce;
+        }
+
+        .skills-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .skills-table td {
+            padding: 8px 12px;
+            width: 25%;
+            vertical-align: middle;
+        }
+
+        .skill-name {
+            font-weight: 500;
+        }
+
+        .skill-rating {
+            color: #ffca28;
+        }
+
+        footer {
+            margin-top: 40px;
+            border-top: 1px solid #edf2f7;
+            padding-top: 20px;
+            text-align: center;
+            font-size: 0.9em;
+            color: #718096;
+        }
+
+        footer a {
+            color: #007bff;
+            text-decoration: none;
+            margin: 0 5px;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <header>
+            <h1>My Profile</h1>
+            <a href="contact.html" class="btn-contact">(Contact Me)</a>
+        </header>
+
+        <main>
+
+            <section class="profile-section">
+                <table class="profile-table">
+                    <tr>
+                        <td class="profile-img-cell">
+
+                            <img src="Frank.jpg" alt="Profile Picture" class="profile-img">
+                        </td>
+                        <td class="profile-info-cell">
+                            <h2>ธวัชชัย แสงดารา</h2>
+                            <p class="title"><b>ตำแหน่ง:</b>Student</p>
+                            <p><b>สาขาวิชา:</b> เทคโนโลยีดิจิทัลและสารสนเทศ</p>
+                            <p><b>สถาบันการศึกษา:</b> สถาบันการจัดการปัญญาภิวัฒน์ (PIM)</p>
+                        </td>
+                    </tr>
+                </table>
+            </section>
+
+
+            <section class="about-section">
+                <h3>About me</h3>
+                <p>ชื่อ: แฟรงค์ อายุ: 19 ปี เวลาว่างชอบนั่งฟังเพลงหรือว่าดูหนัง และ
+                    เป็นคนที่รักสัตว์โดยเฉพาะแมวชอบแมวมากๆ</p>
+            </section>
+
+
+            <section class="favorites-section">
+                <h3>(My Favorite Food)</h3>
+                <ol>
+                    <li>ข้าวผัดกะเพรา</li>
+                    <li>ข้าวผัด</li>
+                    <li>ไก่ทอด</li>
+                </ol>
+            </section>
+
+
+            <section class="experience-section">
+                <h3>Experience (ประสบการณ์การทำงาน)</h3>
+                <table class="experience-table">
+                    <thead>
+                        <tr>
+                            <th>Year</th>
+                            <th>Work Place</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>2006 - 2019</td>
+                            <td>No job</td>
+                        </tr>
+                        <tr>
+                            <td>2020 - 2023</td>
+                            <td>general employee</td>
+                        </tr>
+                        <tr>
+                            <td>2026 - 2026</td>
+                            <td>CP 7-11</td>
+                        </tr>
+                        <tr>
+                            <td>2026 - Present</td>
+                            <td>Panyapiwat Institute of Management</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+
+            <section class="skills-section">
+                <h3>Skills</h3>
+                <div class="skills-border-box">
+                    <table class="skills-table">
+                        <tr>
+                            <td class="skill-name">Java Programming</td>
+                            <td class="skill-rating">⭐⭐⭐⭐</td>
+                            <td class="skill-name">SQL</td>
+                            <td class="skill-rating">⭐⭐</td>
+                        </tr>
+                        <tr>
+                            <td class="skill-name">Adobe Photoshop</td>
+                            <td class="skill-rating">⭐</td>
+                            <td class="skill-name">Adobe Illustrator</td>
+                            <td class="skill-rating">⭐</td>
+                        </tr>
+                    </table>
+                </div>
+            </section>
+        </main>
+
+
+        <footer>
+
+
+        </footer>
+    </div>
+
+</body>
+
+</html>
